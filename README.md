@@ -21,7 +21,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-projects-dark.svg"><img src="assets/header-projects-light.svg" alt="Projects" width="100%"></picture>
 
-<a href="https://github.com/jaredrojas08/gravity-gardener"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-gravity-gardener-dark.svg"><img src="assets/row-gravity-gardener-light.svg" alt="Gravity Gardener: Unity, C#. Arcade game: catch anti-gravity crops floating off your space farm before you miss the daily quota." width="100%"></picture></a>
+<a href="https://dgacornell.itch.io/cumulo-climb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-cumulo-climb-dark.svg"><img src="assets/row-cumulo-climb-light.svg" alt="Cumulo Climb: Unity, C#. Pixel-art platformer built with DGA's summer team: climb through the clouds. Play it in the browser." width="100%"></picture></a>
 
 <a href="https://github.com/jaredrojas08/bearplan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-bearplan-dark.svg"><img src="assets/row-bearplan-light.svg" alt="BearPlan: TypeScript. Cornell degree planner: drag courses onto your major's checklist and see what's left." width="100%"></picture></a>
 
